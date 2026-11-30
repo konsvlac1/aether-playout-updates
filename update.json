@@ -1,8 +1,8 @@
 {
- "version": "1.80.1",
- "date": "2026-11-30",
+ "version": "1.80.2",
+ "date": "2026-12-01",
  "notes": {
-  "en": "The FM transmitter in one place: Settings → Sound → Sound cards → FM transmitter. One choice says whether there is a transmitter and who adds the pre-emphasis — the transmitter itself (almost every transmitter, a simple PLL too) or Aether. Before, it was asked in two places (the Sound processor page and Sound cards) that could disagree; the Sound processor page now shows the choice with a link. Nothing changes on air: the choice is read from the settings you already have.",
-  "el": "Ο πομπός FM σε ένα σημείο: Ρυθμίσεις → Ήχος → Κάρτες ήχου → Πομπός FM. Μία επιλογή λέει αν υπάρχει πομπός και ποιος προσθέτει την προέμφαση — ο ίδιος ο πομπός (σχεδόν κάθε πομπός, και ένα απλό PLL) ή το Aether. Πριν ρωτιόταν σε δύο σημεία (η σελίδα Επεξεργαστής ήχου και οι Κάρτες ήχου) που μπορούσαν να διαφωνούν· η σελίδα Επεξεργαστής ήχου δείχνει τώρα την επιλογή με έναν σύνδεσμο. Τίποτα δεν αλλάζει στον αέρα: η επιλογή διαβάζεται από τις ρυθμίσεις που ήδη έχετε."
+  "en": "Crackle on the off-air monitor counted correctly: the monitor took the sharp attacks of real cymbals and hi-hats for crackle — 9 to 64 a minute on clean CD songs, measured — and now counts only short isolated clicks (0 to 4 a minute on the same songs; real clicks are still found). Clarity (new, Sound processor → Simple): one control for a clearer or warmer sound — + takes the muddy low mids down and brings voices, presence and air forward. 0 in every preset: nothing changes on air until you turn it.",
+  "el": "Το τρίξιμο στον Έλεγχο εκπομπής (off-air) μετριέται σωστά: ο έλεγχος έπαιρνε τα απότομα χτυπήματα από πραγματικά πιατίνια και hi-hat για τρίξιμο — 9 έως 64 το λεπτό σε καθαρά τραγούδια από CD, μετρημένο — και τώρα μετρά μόνο σύντομα, μεμονωμένα κλικ (0 έως 4 το λεπτό στα ίδια τραγούδια· τα πραγματικά κλικ βρίσκονται ακόμη). Καθαρότητα (νέο, Επεξεργαστής ήχου → Απλή): ένα χειριστήριο για πιο καθαρό ή πιο ζεστό ήχο — το + χαμηλώνει τα θολά χαμηλομεσαία και φέρνει μπροστά τις φωνές, την παρουσία και τον αέρα. 0 σε κάθε preset: τίποτα δεν αλλάζει στον αέρα μέχρι να το γυρίσετε."
  }
 }
