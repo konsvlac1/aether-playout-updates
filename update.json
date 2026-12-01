@@ -1,8 +1,8 @@
 {
- "version": "1.82.1",
+ "version": "1.83",
  "date": "2026-12-02",
  "notes": {
-  "en": "More headroom for the transmitter: Settings → Sound → Sound cards → Headroom for the transmitter's overshoot now goes up to 20 dB. Up to 3 dB the peaks are held lower and the loudness stays; above 3 dB the rest is a plain level cut, for a transmitter whose AUX input overloads and crackles.",
-  "el": "Περισσότερο περιθώριο για τον πομπό: Ρυθμίσεις → Ήχος → Κάρτες ήχου → Περιθώριο για την υπερύψωση του πομπού φτάνει πλέον τα 20 dB. Έως 3 dB οι κορυφές κρατιούνται πιο χαμηλά και η ένταση μένει· πάνω από 3 dB το υπόλοιπο είναι απλό χαμήλωμα στάθμης, για πομπό που η είσοδος AUX του υπερφορτώνει και τρίζει."
+  "en": "Transmitter guard: Settings → Sound → Sound cards → Raise the headroom by itself when FM crackles. With the off-air monitor on, when the crackle falls on the loudest peaks (a transmitter's input that overloads, as a simple PLL transmitter on AUX), Aether raises the transmitter headroom 2 dB at a time, at most every 20 minutes, up to the limit you choose (6, 10 or 20 dB); after an hour without crackle it steps back down, never below your own setting, and it does not seesaw. Every change is an off-air event. It is switched on by itself (up to 10 dB) on a station whose main card already feeds an FM transmitter, and by the “FM transmitter mode on” button; Off keeps it off.",
+  "el": "Προστασία πομπού: Ρυθμίσεις → Ήχος → Κάρτες ήχου → Αύξηση του περιθωρίου αυτόματα όταν το FM τρίζει. Με την παρακολούθηση εκπομπής ανοιχτή, όταν το τρίξιμο πέφτει στις πιο δυνατές κορυφές (είσοδος πομπού που υπερφορτώνει, όπως ένας απλός πομπός PLL σε AUX), το Aether ανεβάζει το περιθώριο του πομπού 2 dB τη φορά, το πολύ κάθε 20 λεπτά, έως το όριο που διαλέγετε (6, 10 ή 20 dB)· μετά από μία ώρα χωρίς τρίξιμο κατεβαίνει πάλι, ποτέ κάτω από τη δική σας ρύθμιση, χωρίς να πηγαινοέρχεται. Κάθε αλλαγή είναι ένα συμβάν εκπομπής. Ανοίγει μόνη της (έως 10 dB) σε σταθμό που η κύρια κάρτα του ήδη τροφοδοτεί πομπό FM, και με το κουμπί «Λειτουργία πομπού FM»· το Κλειστό την κρατά κλειστή."
  }
 }
