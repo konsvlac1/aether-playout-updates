@@ -1,8 +1,8 @@
 {
- "version": "1.84.2",
+ "version": "1.84.3",
  "date": "2026-12-02",
  "notes": {
-  "en": "FM transmitters that add 75 µs pre-emphasis themselves (many cheap ones, a car PLL too) on 50 µs radios (Greece, Europe): new choice under Settings → Sound → Sound cards. Aether pre-emphasises with the radios' 50 µs, holds the peaks there and takes the transmitter's own 75 µs off, so the transmitter sends exactly what a 50 µs station sends: no highs 3–4 dB too strong (harsh), and none of the high peaks that overdrive it (crackle), at full level. Measured: heard flat within 0.02 dB, the modulator's peaks held at the ceiling. On-air Match starts over with it.",
-  "el": "Πομποί FM που προσθέτουν μόνοι τους προέμφαση 75 µs (πολλοί φθηνοί, και ένα PLL αυτοκινήτου) σε ραδιόφωνα 50 µs (Ελλάδα, Ευρώπη): νέα επιλογή στις Ρυθμίσεις → Ήχος → Κάρτες ήχου. Το Aether κάνει προέμφαση 50 µs όπως τα ραδιόφωνα, κρατά εκεί τις κορυφές και αφαιρεί τα 75 µs του πομπού, ώστε ο πομπός να στέλνει ακριβώς ό,τι ένας σταθμός 50 µs: χωρίς πρίμα 3–4 dB πιο δυνατά (σκληρά) και χωρίς τις ψηλές κορυφές που τον παραφορτώνουν (τρίξιμο), στην πλήρη στάθμη. Μετρημένο: ακούγεται επίπεδο μέσα σε 0,02 dB, οι κορυφές του διαμορφωτή κρατιούνται στο όριο. Το On-air Match ξεκινά από την αρχή."
+  "en": "FM clean by default: an FM station on Aether Sound at −9 LUFS goes to −10 LUFS, once. At −9 the final clipper worked about 3 dB all the time on music — the grit on loud parts, on air and on the stream; at −10 it rests (0.1 dB, measured live on a station), the bass and mids are 4 dB cleaner and keep twice the drum hit, for 1 dB of loudness. Settings → Levels: “FM radio −10 LUFS (clean)” is the FM choice now; −9 stays as “FM loud”, and a station that sets it again keeps it.",
+  "el": "Καθαρό FM εξ ορισμού: ένας σταθμός FM με Aether Sound στα −9 LUFS πηγαίνει στα −10 LUFS, μία φορά. Στα −9 ο τελικός clipper δούλευε περίπου 3 dB συνέχεια στη μουσική — το «τρίξιμο» στα δυνατά σημεία, στον αέρα και στο stream· στα −10 ξεκουράζεται (0,1 dB, μετρημένο ζωντανά σε σταθμό), τα μπάσα και τα μεσαία είναι 4 dB πιο καθαρά και κρατούν το διπλό χτύπημα των ντραμς, για 1 dB ένταση. Ρυθμίσεις → Στάθμες: το «Ραδιόφωνο FM −10 LUFS (καθαρό)» είναι τώρα η επιλογή για FM· το −9 μένει ως «FM δυνατό» και ένας σταθμός που το ξαναβάζει το κρατά."
  }
 }
