@@ -1,8 +1,8 @@
 {
- "version": "1.85.2",
- "date": "2026-12-03",
+ "version": "1.86",
+ "date": "2026-12-04",
  "notes": {
-  "en": "Every music preset on a clear, balanced tone: the warm, open sound of your reference station, one step less warm in the low mids so the voices stay clear (bass +3, warmth +2, presence −3, top end −8 against the mids). Measured on songs in FM mode: as loud, as clean or cleaner (bass cleaner in every preset), and a kick turns the voice down less. Unedited copies follow.",
-  "el": "Όλα τα μουσικά presets σε καθαρό, ισορροπημένο ήχο: ο ζεστός, ανοιχτός ήχος του σταθμού αναφοράς σας, ένα βήμα λιγότερο ζεστός στα χαμηλά μεσαία ώστε οι φωνές να μένουν καθαρές (μπάσα +3, ζεστασιά +2, παρουσία −3, πρίμα −8 σε σχέση με τα μεσαία). Μετρημένο σε τραγούδια σε λειτουργία FM: ίδια ένταση, το ίδιο καθαρό ή καθαρότερο (τα μπάσα καθαρότερα σε κάθε preset), και το κικ χαμηλώνει λιγότερο τη φωνή. Τα αμετάβλητα αντίγραφα ακολουθούν."
+  "en": "FM sound fixed: the FM highs limiter — which keeps the transmitter's pre-emphasis from over-modulating — had not worked since 1.78.1 in most presets (a buffer kept its old length), so the bright peaks were left to the sound card's last limiter or to the transmitter itself: a quieter, flatter, crackly sound on the radio. It works again, and now from 6.4 kHz (was 9.6 kHz). Measured through the card's pre-emphasis and a radio: louder on air, cleaner in the bass, the voices and the highs.",
+  "el": "Διόρθωση ήχου FM: ο περιοριστής πρίμων FM — που εμποδίζει την προέμφαση του πομπού να υπερδιαμορφώνει — δεν λειτουργούσε από την 1.78.1 στα περισσότερα presets (ένας buffer κρατούσε το παλιό του μήκος), οπότε οι φωτεινές κορυφές έμεναν στον τελευταίο περιοριστή της κάρτας ήχου ή στον ίδιο τον πομπό: πιο σιγανός, πιο επίπεδος ήχος με τριξίματα στο ραδιόφωνο. Λειτουργεί ξανά, και τώρα από τα 6,4 kHz (ήταν 9,6 kHz). Μετρημένο μέσω της προέμφασης της κάρτας και ενός δέκτη: πιο δυνατά στον αέρα, πιο καθαρά τα μπάσα, οι φωνές και τα πρίμα."
  }
 }
