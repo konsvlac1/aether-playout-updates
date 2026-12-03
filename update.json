@@ -1,8 +1,8 @@
 {
- "version": "1.85.1",
- "date": "2026-12-02",
+ "version": "1.85.2",
+ "date": "2026-12-03",
  "notes": {
-  "en": "Sound Match: the page lists your station again (on air through the off-air receiver, or its stream) — since 1.79 it stopped before filling that list, so “Your station” was empty. The Off-air monitor now shows where the crackle comes from (the crackle diagnosis), which it never displayed. Matching automatically changes the sound it listens to: with your station's stream chosen and the stream on its own sound, the stream's sound (1.85 changed the sound on air instead, so the second pass heard no change). Matching on air is steadier: five minutes a pass, the second pass corrects half, the voices' band (Mid bands) stays within ±3 dB, and the stereo width is left as it is.",
-  "el": "Sound Match: η σελίδα δείχνει ξανά τον σταθμό σας (στον αέρα μέσω του δέκτη παρακολούθησης, ή το stream του) — από την 1.79 σταματούσε πριν γεμίσει αυτή τη λίστα, οπότε το «Ο σταθμός σας» ήταν άδειο. Η παρακολούθηση εκπομπής δείχνει τώρα από πού έρχεται το τρίξιμο (η διάγνωση), που δεν εμφανιζόταν ποτέ. Το αυτόματο ταίριασμα αλλάζει τον ήχο που ακούει: με επιλεγμένο το stream του σταθμού και το stream με δικό του ήχο, αλλάζει τον ήχο του stream (η 1.85 άλλαζε αντί γι' αυτό τον ήχο στον αέρα, οπότε το δεύτερο πέρασμα δεν άκουγε αλλαγή). Το ταίριασμα στον αέρα είναι πιο σταθερό: πέντε λεπτά κάθε πέρασμα, το δεύτερο πέρασμα διορθώνει το μισό, η ζώνη των φωνών (Ζώνες μεσαίων) μένει μέσα σε ±3 dB και το στερεοφωνικό πλάτος μένει όπως είναι."
+  "en": "Every music preset on a clear, balanced tone: the warm, open sound of your reference station, one step less warm in the low mids so the voices stay clear (bass +3, warmth +2, presence −3, top end −8 against the mids). Measured on songs in FM mode: as loud, as clean or cleaner (bass cleaner in every preset), and a kick turns the voice down less. Unedited copies follow.",
+  "el": "Όλα τα μουσικά presets σε καθαρό, ισορροπημένο ήχο: ο ζεστός, ανοιχτός ήχος του σταθμού αναφοράς σας, ένα βήμα λιγότερο ζεστός στα χαμηλά μεσαία ώστε οι φωνές να μένουν καθαρές (μπάσα +3, ζεστασιά +2, παρουσία −3, πρίμα −8 σε σχέση με τα μεσαία). Μετρημένο σε τραγούδια σε λειτουργία FM: ίδια ένταση, το ίδιο καθαρό ή καθαρότερο (τα μπάσα καθαρότερα σε κάθε preset), και το κικ χαμηλώνει λιγότερο τη φωνή. Τα αμετάβλητα αντίγραφα ακολουθούν."
  }
 }
