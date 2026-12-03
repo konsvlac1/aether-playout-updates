@@ -1,8 +1,8 @@
 {
- "version": "1.86",
+ "version": "1.86.1",
  "date": "2026-12-04",
  "notes": {
-  "en": "FM sound fixed: the FM highs limiter — which keeps the transmitter's pre-emphasis from over-modulating — had not worked since 1.78.1 in most presets (a buffer kept its old length), so the bright peaks were left to the sound card's last limiter or to the transmitter itself: a quieter, flatter, crackly sound on the radio. It works again, and now from 6.4 kHz (was 9.6 kHz). Measured through the card's pre-emphasis and a radio: louder on air, cleaner in the bass, the voices and the highs.",
-  "el": "Διόρθωση ήχου FM: ο περιοριστής πρίμων FM — που εμποδίζει την προέμφαση του πομπού να υπερδιαμορφώνει — δεν λειτουργούσε από την 1.78.1 στα περισσότερα presets (ένας buffer κρατούσε το παλιό του μήκος), οπότε οι φωτεινές κορυφές έμεναν στον τελευταίο περιοριστή της κάρτας ήχου ή στον ίδιο τον πομπό: πιο σιγανός, πιο επίπεδος ήχος με τριξίματα στο ραδιόφωνο. Λειτουργεί ξανά, και τώρα από τα 6,4 kHz (ήταν 9,6 kHz). Μετρημένο μέσω της προέμφασης της κάρτας και ενός δέκτη: πιο δυνατά στον αέρα, πιο καθαρά τα μπάσα, οι φωνές και τα πρίμα."
+  "en": "FM highs limiter from 9.6 kHz again: 1.86 started it at 6.4 kHz, which measured cleaner in the lab but, heard through a real transmitter, took 2.5–3.7 dB out of the voices' clarity and the sparkle (2–8 kHz). The 1.86 fix (it works again) stays. Its corner can be set in a preset (fm_hf_corner).",
+  "el": "Ο περιοριστής πρίμων FM ξανά από τα 9,6 kHz: η 1.86 τον ξεκινούσε από τα 6,4 kHz, που στο εργαστήριο μετρούσε καθαρότερο, αλλά ακουσμένο μέσα από πραγματικό πομπό αφαιρούσε 2,5–3,7 dB από την καθαρότητα των φωνών και τη λάμψη (2–8 kHz). Η διόρθωση της 1.86 (λειτουργεί ξανά) μένει. Η συχνότητά του ρυθμίζεται σε ένα preset (fm_hf_corner)."
  }
 }
