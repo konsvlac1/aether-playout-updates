@@ -1,8 +1,8 @@
 {
- "version": "1.90",
- "date": "2026-12-05",
+ "version": "1.90.1",
+ "date": "2026-12-06",
  "notes": {
-  "en": "Preset review. Every band of every preset now has its own speed and limit for its frequency (slower in the deep bass, faster in the highs) instead of the pairs left from the move to 9 bands, and unused equaliser slots are switched off. Measured on 20 songs: the same tone, loudness and cleanliness — a tidier base for your own changes, not a different sound.",
-  "el": "Έλεγχος των presets. Κάθε μπάντα κάθε preset έχει τώρα τη δική της ταχύτητα και το δικό της όριο για τη συχνότητά της (πιο αργά στα βαθιά μπάσα, πιο γρήγορα στα πρίμα) αντί για τα ζευγάρια που είχαν μείνει από το πέρασμα στις 9 μπάντες, και οι αχρησιμοποίητες θέσεις του ισοσταθμιστή είναι κλειστές. Μετρήθηκε σε 20 τραγούδια: ίδιος ήχος, ίδια ένταση και καθαρότητα — μια πιο τακτοποιημένη βάση για τις δικές σας αλλαγές, όχι διαφορετικός ήχος."
+  "en": "Cleaner presets. Clear & Dynamic no longer adds Punch and transient restore (they made voices and cymbals 7–15 dB dirtier), and its bass limiter recovers more gently; Urban, FM Rock, FM Smooth and Greek Pop work without the bass clipper (3 dB cleaner bass, more punch); FM Pro without the extra compression and Kick, with muddiness control (the voice no longer dips under the kick drum). The same loudness and bass, measured on 20 songs.",
+  "el": "Πιο καθαρά presets. Το Clear & Dynamic δεν προσθέτει πια Punch και επαναφορά της κρούσης (έκαναν φωνές και πιατίνια 7–15 dB πιο βρόμικα) και ο περιοριστής των μπάσων του επανέρχεται πιο ομαλά· τα Urban, FM Rock, FM Smooth και Greek Pop δουλεύουν χωρίς τον ψαλιδιστή μπάσων (3 dB πιο καθαρά μπάσα, περισσότερο punch)· το FM Pro χωρίς την επιπλέον συμπίεση και το Kick, με έλεγχο θολότητας (η φωνή δεν βουλιάζει πια κάτω από το τύμπανο). Ίδια ένταση και ίδια μπάσα, μετρημένα σε 20 τραγούδια."
  }
 }
