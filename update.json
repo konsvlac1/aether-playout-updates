@@ -1,8 +1,8 @@
 {
- "version": "1.90.1",
- "date": "2026-12-06",
+ "version": "1.90.4",
+ "date": "2026-12-07",
  "notes": {
-  "en": "Cleaner presets. Clear & Dynamic no longer adds Punch and transient restore (they made voices and cymbals 7–15 dB dirtier), and its bass limiter recovers more gently; Urban, FM Rock, FM Smooth and Greek Pop work without the bass clipper (3 dB cleaner bass, more punch); FM Pro without the extra compression and Kick, with muddiness control (the voice no longer dips under the kick drum). The same loudness and bass, measured on 20 songs.",
-  "el": "Πιο καθαρά presets. Το Clear & Dynamic δεν προσθέτει πια Punch και επαναφορά της κρούσης (έκαναν φωνές και πιατίνια 7–15 dB πιο βρόμικα) και ο περιοριστής των μπάσων του επανέρχεται πιο ομαλά· τα Urban, FM Rock, FM Smooth και Greek Pop δουλεύουν χωρίς τον ψαλιδιστή μπάσων (3 dB πιο καθαρά μπάσα, περισσότερο punch)· το FM Pro χωρίς την επιπλέον συμπίεση και το Kick, με έλεγχο θολότητας (η φωνή δεν βουλιάζει πια κάτω από το τύμπανο). Ίδια ένταση και ίδια μπάσα, μετρημένα σε 20 τραγούδια."
+  "en": "Manual Next now fades the current program to silence before starting the queued item; automatic segue mixing is unchanged. The hour-flow item editor has an Undo button beside Save to restore the values from when editing began.",
+  "el": "Το χειροκίνητο «Επόμενο» σβήνει τώρα το τρέχον πρόγραμμα μέχρι τη σιωπή πριν ξεκινήσει το επόμενο στοιχείο της λίστας· η αυτόματη μίξη συνεχίζεται όπως πριν. Η επεξεργασία στοιχείων ροής ώρας έχει κουμπί «Αναίρεση» δίπλα στην «Αποθήκευση», για επαναφορά των τιμών που υπήρχαν όταν ξεκίνησε η επεξεργασία."
  }
 }
