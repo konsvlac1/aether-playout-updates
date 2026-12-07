@@ -1,8 +1,8 @@
 {
- "version": "1.90.4",
- "date": "2026-12-07",
+ "version": "1.91",
+ "date": "2026-12-08",
  "notes": {
-  "en": "Manual Next now fades the current program to silence before starting the queued item; automatic segue mixing is unchanged. The hour-flow item editor has an Undo button beside Save to restore the values from when editing began.",
-  "el": "Το χειροκίνητο «Επόμενο» σβήνει τώρα το τρέχον πρόγραμμα μέχρι τη σιωπή πριν ξεκινήσει το επόμενο στοιχείο της λίστας· η αυτόματη μίξη συνεχίζεται όπως πριν. Η επεξεργασία στοιχείων ροής ώρας έχει κουμπί «Αναίρεση» δίπλα στην «Αποθήκευση», για επαναφορά των τιμών που υπήρχαν όταν ξεκίνησε η επεξεργασία."
+  "en": "Aether Playout is now Hertzion Playout (and Aether Sound is Hertzion Sound): the same program, settings, music and data, under a name of its own. Updating works as before. Sound: Auto Deep Bass and Auto Bass are back in the music presets, so the bass stays the same from song to song (it moved by up to 5 dB between songs in 1.90.2–1.90.4), with 3 dB more Brilliance for the highs; the cleaner sound of 1.90.2 is kept.",
+  "el": "Το Aether Playout λέγεται πλέον Hertzion Playout (και το Aether Sound Hertzion Sound): το ίδιο πρόγραμμα, με τις ίδιες ρυθμίσεις, μουσική και δεδομένα, με δικό του όνομα. Η ενημέρωση γίνεται όπως πριν. Ήχος: τα Auto Deep Bass και Auto Bass επιστρέφουν στα μουσικά presets, ώστε τα μπάσα να μένουν ίδια από τραγούδι σε τραγούδι (στις 1.90.2–1.90.4 άλλαζαν έως 5 dB ανάμεσα στα τραγούδια), με 3 dB περισσότερο Brilliance για τα πρίμα· ο πιο καθαρός ήχος της 1.90.2 μένει."
  }
 }
