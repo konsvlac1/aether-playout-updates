@@ -1,8 +1,8 @@
 {
- "version": "1.91.1",
- "date": "2026-12-08",
+ "version": "1.92",
+ "date": "2026-12-09",
  "notes": {
-  "en": "The music presets are a little louder again (about 0.3 dB), closer to the loudness target: since 1.90.2 the loudness is set before the final limiter (cleaner), and the limiter then took 0.7–1 dB off. The last step aims 0.5 dB higher; the compressors keep the real target, and the sound stays as clean and steady as in 1.91. Stations on an unedited preset get it by themselves; edited sounds and own presets stay as they are.",
-  "el": "Οι μουσικές προρυθμίσεις ακούγονται ξανά λίγο δυνατότερα (περίπου 0,3 dB), πιο κοντά στον στόχο έντασης: από την 1.90.2 η ένταση ρυθμίζεται πριν από τον τελικό limiter (πιο καθαρά) και ο limiter έπειτα αφαιρούσε 0,7–1 dB. Το τελευταίο στάδιο στοχεύει πλέον 0,5 dB ψηλότερα· οι συμπιεστές κρατούν τον πραγματικό στόχο και ο ήχος μένει τόσο καθαρός και σταθερός όσο στην 1.91. Οι σταθμοί σε αμετάβλητη προρύθμιση το παίρνουν μόνοι τους· οι επεξεργασμένοι ήχοι και οι δικές σας προρυθμίσεις μένουν όπως είναι."
+  "en": "Hertzion everywhere: the last traces of the old name are gone from inside the program too: its folders and files, the names of the settings, the database file, the Docker names, and on Windows the Audio Bridge (its folder, shortcut and program). Nothing is lost: an installation keeps working as it is and shows in Settings → System → Updates how to move it once (Windows: the new install block, which moves C:\\Aether to C:\\Hertzion and copies the data; Linux: four commands in its folder). Settings, music, voice tracks, backups and the https certificate stay. After the update, log in once more.",
+  "el": "Hertzion παντού: τα τελευταία ίχνη του παλιού ονόματος φεύγουν και από το εσωτερικό του προγράμματος: φάκελοι και αρχεία, ονόματα ρυθμίσεων, το αρχείο της βάσης, τα ονόματα του Docker και στα Windows η Audio Bridge (φάκελος, συντόμευση και πρόγραμμα). Δεν χάνεται τίποτα: μια εγκατάσταση συνεχίζει να δουλεύει όπως είναι και δείχνει στις Ρυθμίσεις → Σύστημα → Ενημερώσεις πώς μεταφέρεται μία φορά (Windows: το νέο μπλοκ εγκατάστασης, που μεταφέρει το C:\\Aether στο C:\\Hertzion και αντιγράφει τα δεδομένα· Linux: τέσσερις εντολές στον φάκελό της). Ρυθμίσεις, μουσική, voice tracks, αντίγραφα ασφαλείας και το πιστοποιητικό https μένουν. Μετά την ενημέρωση, συνδεθείτε άλλη μία φορά."
  }
 }
