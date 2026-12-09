@@ -1,8 +1,8 @@
 {
- "version": "1.92",
- "date": "2026-12-09",
+ "version": "1.92.1",
+ "date": "2026-12-10",
  "notes": {
-  "en": "Hertzion everywhere: the last traces of the old name are gone from inside the program too: its folders and files, the names of the settings, the database file, the Docker names, and on Windows the Audio Bridge (its folder, shortcut and program). Nothing is lost: an installation keeps working as it is and shows in Settings → System → Updates how to move it once (Windows: the new install block, which moves C:\\Aether to C:\\Hertzion and copies the data; Linux: four commands in its folder). Settings, music, voice tracks, backups and the https certificate stay. After the update, log in once more.",
-  "el": "Hertzion παντού: τα τελευταία ίχνη του παλιού ονόματος φεύγουν και από το εσωτερικό του προγράμματος: φάκελοι και αρχεία, ονόματα ρυθμίσεων, το αρχείο της βάσης, τα ονόματα του Docker και στα Windows η Audio Bridge (φάκελος, συντόμευση και πρόγραμμα). Δεν χάνεται τίποτα: μια εγκατάσταση συνεχίζει να δουλεύει όπως είναι και δείχνει στις Ρυθμίσεις → Σύστημα → Ενημερώσεις πώς μεταφέρεται μία φορά (Windows: το νέο μπλοκ εγκατάστασης, που μεταφέρει το C:\\Aether στο C:\\Hertzion και αντιγράφει τα δεδομένα· Linux: τέσσερις εντολές στον φάκελό της). Ρυθμίσεις, μουσική, voice tracks, αντίγραφα ασφαλείας και το πιστοποιητικό https μένουν. Μετά την ενημέρωση, συνδεθείτε άλλη μία φορά."
+  "en": "The update notice now comes from its new home on GitHub (the konvlachos account). Nothing changes for you: the old address keeps working too.",
+  "el": "Η ειδοποίηση για νέες εκδόσεις έρχεται πλέον από τη νέα της θέση στο GitHub (λογαριασμός konvlachos). Για εσάς δεν αλλάζει τίποτα: και η παλιά διεύθυνση συνεχίζει να λειτουργεί."
  }
 }
