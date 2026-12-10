@@ -1,8 +1,8 @@
 {
- "version": "1.92.1",
+ "version": "1.93",
  "date": "2026-12-10",
  "notes": {
-  "en": "The update notice now comes from its new home on GitHub (the konvlachos account). Nothing changes for you: the old address keeps working too.",
-  "el": "Η ειδοποίηση για νέες εκδόσεις έρχεται πλέον από τη νέα της θέση στο GitHub (λογαριασμός konvlachos). Για εσάς δεν αλλάζει τίποτα: και η παλιά διεύθυνση συνεχίζει να λειτουργεί."
+  "en": "Space & depth: a new stage that brings the room of each recording forward (its reverb and the ambience around the instruments), so the sound has depth from front to back like the best sounding stations, instead of standing flat between the speakers. Voices and instruments keep their place and level, loudness and cleanliness measure the same, and mono radios hear exactly the same program; on FM it works under 5 kHz and at most half as much. On in the music presets (Settings → Sound: Space & depth); a sound of your own keeps its settings and can switch it on there.",
+  "el": "Χώρος & βάθος: ένα νέο στάδιο που φέρνει μπροστά τον χώρο κάθε ηχογράφησης (την αντήχηση και την ατμόσφαιρα γύρω από τα όργανα), ώστε ο ήχος να έχει βάθος από μπροστά προς τα πίσω όπως στους καλύτερους σταθμούς, αντί να στέκεται επίπεδος ανάμεσα στα ηχεία. Οι φωνές και τα όργανα κρατούν τη θέση και την ένταση τους, η ένταση και η καθαρότητα μετρούν ίδιες, και τα μονοφωνικά ραδιόφωνα ακούν ακριβώς το ίδιο πρόγραμμα· στο FM δουλεύει κάτω από τα 5 kHz και το πολύ στο μισό. Ενεργό στα μουσικά presets (Ρυθμίσεις → Ήχος: Χώρος & βάθος)· ένας δικός σας ήχος κρατά τις ρυθμίσεις του και μπορεί να το ενεργοποιήσει εκεί."
  }
 }
