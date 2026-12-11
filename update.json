@@ -1,8 +1,8 @@
 {
- "version": "1.97",
+ "version": "1.97.1",
  "date": "2026-12-11",
  "notes": {
-  "en": "Highs guard for a sound card that feeds an FM transmitter (Settings → Sound cards, shown when Hertzion adds the pre-emphasis on the card): a hi-hat, a cymbal or an “s” used to make the card's peak limiter turn the whole program down. The guard turns down only the highs, a moment ahead, so that limiter has less to do. Measured on 20 songs and 8 spots (card at 0 dB headroom): the card limiter at work 41–48 % of the time instead of 82–89 %, the highs 7–9 dB cleaner, about 0.8 dB louder, for about 2.5 dB less air. Off unless switched on — try it by ear.",
-  "el": "Φύλακας πρίμων για κάρτα ήχου που οδηγεί πομπό FM (Ρυθμίσεις → Κάρτες ήχου, εμφανίζεται όταν το Hertzion προσθέτει την προέμφαση στην κάρτα): ένα hi-hat, ένα πιατίνι ή ένα «σ» έκαναν τον limiter κορυφών της κάρτας να χαμηλώνει όλο το πρόγραμμα. Ο φύλακας χαμηλώνει μόνο τα πρίμα, λίγο νωρίτερα, ώστε αυτός ο limiter να έχει λιγότερη δουλειά. Μετρήσεις σε 20 τραγούδια και 8 σποτ (κάρτα με 0 dB περιθώριο): ο limiter της κάρτας δουλεύει το 41–48 % του χρόνου αντί για 82–89 %, τα πρίμα 7–9 dB καθαρότερα, περίπου 0,8 dB δυνατότερα, με περίπου 2,5 dB λιγότερο «αέρα». Ανενεργός μέχρι να τον ενεργοποιήσετε — δοκιμάστε τον με το αυτί."
+  "en": "The Highs guard (Settings → Sound cards) is now always shown, with a line under it that says whether it works with the FM transmitter choice — it works only when Hertzion adds the pre-emphasis on the card, and the line follows the choice at once.",
+  "el": "Ο φύλακας πρίμων (Ρυθμίσεις → Κάρτες ήχου) εμφανίζεται πλέον πάντα, με μια γραμμή από κάτω που λέει αν λειτουργεί με την επιλογή πομπού FM — λειτουργεί μόνο όταν το Hertzion προσθέτει την προέμφαση στην κάρτα, και η γραμμή ακολουθεί αμέσως την επιλογή."
  }
 }
