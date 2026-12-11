@@ -1,8 +1,8 @@
 {
- "version": "1.97.1",
+ "version": "1.98",
  "date": "2026-12-11",
  "notes": {
-  "en": "The Highs guard (Settings → Sound cards) is now always shown, with a line under it that says whether it works with the FM transmitter choice — it works only when Hertzion adds the pre-emphasis on the card, and the line follows the choice at once.",
-  "el": "Ο φύλακας πρίμων (Ρυθμίσεις → Κάρτες ήχου) εμφανίζεται πλέον πάντα, με μια γραμμή από κάτω που λέει αν λειτουργεί με την επιλογή πομπού FM — λειτουργεί μόνο όταν το Hertzion προσθέτει την προέμφαση στην κάρτα, και η γραμμή ακολουθεί αμέσως την επιλογή."
+  "en": "FM highs protection (Settings → Sound cards, next to the FM transmitter): measured on a real station, the presence and the “s” (3–9 kHz) could take the transmitter up to 7 dB over — its own limiter clipped them, grit on voices and cymbals. Two new choices: Clean — Hertzion watches the presence and the “s” as the transmitter will lift them and turns them down just enough (10–16 dB less distortion from the voice to the cymbals, about 1.8 dB less air on loud bright passages); Bright — the FM highs clipper takes only the tips that would be over, what it adds kept above 6 kHz (clean voices and the most air, a light hash on cymbals). Standard stays as before until you choose; try Clean first and listen on a radio.",
+  "el": "Προστασία πρίμων FM (Ρυθμίσεις → Κάρτες ήχου, δίπλα στον πομπό FM): σε μετρήσεις σε πραγματικό σταθμό, η παρουσία και το «σ» (3–9 kHz) μπορούσαν να ανεβάσουν τον πομπό έως 7 dB πάνω από το όριο — ο δικός του limiter τα έκοβε, «τρίξιμο» σε φωνές και πιατίνια. Δύο νέες επιλογές: Καθαρή — το Hertzion παρακολουθεί την παρουσία και το «σ» όπως θα τα ανεβάσει ο πομπός και τα χαμηλώνει όσο χρειάζεται (10–16 dB λιγότερη παραμόρφωση από τη φωνή ως τα πιατίνια, περίπου 1,8 dB λιγότερος «αέρας» στα δυνατά, φωτεινά σημεία)· Λαμπερή — ο clipper πρίμων FM κόβει μόνο τις κορυφές που θα περνούσαν το όριο, με ό,τι προσθέτει πάνω από τα 6 kHz (καθαρές φωνές και ο περισσότερος «αέρας», ελαφρύ «τρίξιμο» στα πιατίνια). Η Κανονική μένει όπως πριν μέχρι να επιλέξετε· δοκιμάστε πρώτα την Καθαρή και ακούστε σε ραδιόφωνο."
  }
 }
