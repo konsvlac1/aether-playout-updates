@@ -1,8 +1,8 @@
 {
- "version": "1.96.2",
+ "version": "1.97",
  "date": "2026-12-11",
  "notes": {
-  "en": "Stream start fix: after a restart of the engine (an update, a restart) the built-in stream (/live or /stationN) used to start at 128 kb/s MP3 for a few seconds and then reconnect at the station's own quality; a station that streams only to its own address also had /live on for those seconds. Now the stream waits for the station's settings and starts once, at the chosen quality and codec, or stays off; without the web part it starts after 15 seconds at 128 kb/s, as before.",
-  "el": "Διόρθωση στην έναρξη της ροής: μετά από επανεκκίνηση της μηχανής (ενημέρωση, επανεκκίνηση) η ενσωματωμένη ροή (/live ή /stationN) ξεκινούσε για λίγα δευτερόλεπτα στα 128 kb/s MP3 και μετά συνδεόταν ξανά στην ποιότητα του σταθμού· ένας σταθμός που εκπέμπει μόνο στη δική του διεύθυνση είχε κι αυτός το /live ανοιχτό για εκείνα τα δευτερόλεπτα. Τώρα η ροή περιμένει τις ρυθμίσεις του σταθμού και ξεκινά μία φορά, στην ποιότητα και τον κωδικοποιητή που έχουν επιλεγεί, ή μένει κλειστή· χωρίς το web μέρος ξεκινά μετά από 15 δευτερόλεπτα στα 128 kb/s, όπως πριν."
+  "en": "Highs guard for a sound card that feeds an FM transmitter (Settings → Sound cards, shown when Hertzion adds the pre-emphasis on the card): a hi-hat, a cymbal or an “s” used to make the card's peak limiter turn the whole program down. The guard turns down only the highs, a moment ahead, so that limiter has less to do. Measured on 20 songs and 8 spots (card at 0 dB headroom): the card limiter at work 41–48 % of the time instead of 82–89 %, the highs 7–9 dB cleaner, about 0.8 dB louder, for about 2.5 dB less air. Off unless switched on — try it by ear.",
+  "el": "Φύλακας πρίμων για κάρτα ήχου που οδηγεί πομπό FM (Ρυθμίσεις → Κάρτες ήχου, εμφανίζεται όταν το Hertzion προσθέτει την προέμφαση στην κάρτα): ένα hi-hat, ένα πιατίνι ή ένα «σ» έκαναν τον limiter κορυφών της κάρτας να χαμηλώνει όλο το πρόγραμμα. Ο φύλακας χαμηλώνει μόνο τα πρίμα, λίγο νωρίτερα, ώστε αυτός ο limiter να έχει λιγότερη δουλειά. Μετρήσεις σε 20 τραγούδια και 8 σποτ (κάρτα με 0 dB περιθώριο): ο limiter της κάρτας δουλεύει το 41–48 % του χρόνου αντί για 82–89 %, τα πρίμα 7–9 dB καθαρότερα, περίπου 0,8 dB δυνατότερα, με περίπου 2,5 dB λιγότερο «αέρα». Ανενεργός μέχρι να τον ενεργοποιήσετε — δοκιμάστε τον με το αυτί."
  }
 }
